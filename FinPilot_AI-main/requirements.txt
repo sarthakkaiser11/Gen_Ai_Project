@@ -1,0 +1,10 @@
+langchain-community
+langchain-google-genai
+langchain-groq
+langgraph
+langchain
+chromadb
+pypdf
+sentence-transformers
+fastapi
+uvicorn
